@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "sheets": [
+    {"id":"north-trench","register":"TREN-0001","title":"北区探方定位表","kind":"水平高程","file":"north-trench.json"},
+    {"id":"north-profile","register":"LAYE-0002","title":"北区叠压剖面","kind":"剖面控制","file":"north-profile.json"},
+    {"id":"east-grid","register":"GRID-0001","title":"东区地表采集","kind":"网格记录","file":"east-grid.json"},
+    {"id":"east-section","register":"SECT-0002","title":"东区剖面复测","kind":"剖面控制","file":"east-section.json"},
+    {"id":"west-magnet","register":"GEO-0001","title":"西区物探测线","kind":"物探复核","file":"west-magnet.json"},
+    {"id":"south-depth","register":"LEVE-0003","title":"南区出土标高","kind":"水平高程","file":"south-depth.json"}
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "id": "east-grid",
+  "register": "GRID-0001",
+  "datum": "发掘区独立基准",
+  "points": [
+    {
+      "point": "EAST-GRID-01",
+      "east": 651.4,
+      "north": 1118.5,
+      "elevation": 34.61
+    },
+    {
+      "point": "EAST-GRID-02",
+      "east": 652.65,
+      "north": 1118.5,
+      "elevation": 34.72
+    },
+    {
+      "point": "EAST-GRID-03",
+      "east": 653.9,
+      "north": 1118.5,
+      "elevation": 34.83
+    },
+    {
+      "point": "EAST-GRID-04",
+      "east": 655.15,
+      "north": 1118.5,
+      "elevation": 34.94
+    },
+    {
+      "point": "EAST-GRID-05",
+      "east": 656.4,
+      "north": 1118.5,
+      "elevation": 35.05
+    },
+    {
+      "point": "EAST-GRID-06",
+      "east": 657.65,
+      "north": 1118.5,
+      "elevation": 35.16
+    },
+    {
+      "point": "EAST-GRID-07",
+      "east": 658.9,
+      "north": 1118.5,
+      "elevation": 35.27
+    },
+    {
+      "point": "EAST-GRID-08",
+      "east": 660.15,
+      "north": 1118.5,
+      "elevation": 35.38
+    },
+    {
+      "point": "EAST-GRID-09",
+      "east": 661.4,
+      "north": 1118.5,
+      "elevation": 35.49
+    },
+    {
+      "point": "EAST-GRID-10",
+      "east": 662.65,
+      "north": 1118.5,
+      "elevation": 35.6
+    },
+    {
+      "point": "EAST-GRID-11",
+      "east": 663.9,
+      "north": 1118.5,
+      "elevation": 34.5
+    },
+    {
+      "point": "EAST-GRID-12",
+      "east": 650.15,
+      "north": 1119.3,
+      "elevation": 34.4
+    },
+    {
+      "point": "EAST-GRID-13",
+      "east": 651.4,
+      "north": 1119.3,
+      "elevation": 34.51
+    },
+    {
+      "point": "EAST-GRID-14",
+      "east": 652.65,
+      "north": 1119.3,
+      "elevation": 34.62
+    },
+    {
+      "point": "EAST-GRID-15",
+      "east": 653.9,
+      "north": 1119.3,
+      "elevation": 34.73
+    },
+    {
+      "point": "EAST-GRID-16",
+      "east": 655.15,
+      "north": 1119.3,
+      "elevation": 34.84
+    },
+    {
+      "point": "EAST-GRID-17",
+      "east": 656.4,
+      "north": 1119.3,
+      "elevation": 34.95
+    },
+    {
+      "point": "EAST-GRID-18",
+      "east": 657.65,
+      "north": 1119.3,
+      "elevation": 35.06
+    },
+    {
+      "point": "EAST-GRID-19",
+      "east": 658.9,
+      "north": 1119.3,
+      "elevation": 35.17
+    },
+    {
+      "point": "EAST-GRID-20",
+      "east": 660.15,
+      "north": 1119.3,
+      "elevation": 35.28
+    },
+    {
+      "point": "EAST-GRID-21",
+      "east": 661.4,
+      "north": 1119.3,
+      "elevation": 35.39
+    },
+    {
+      "point": "EAST-GRID-22",
+      "east": 662.65,
+      "north": 1119.3,
+      "elevation": 34.29
+    },
+    {
+      "point": "EAST-GRID-23",
+      "east": 663.9,
+      "north": 1119.3,
+      "elevation": 34.4
+    },
+    {
+      "point": "EAST-GRID-24",
+      "east": 650.15,
+      "north": 1120.1,
+      "elevation": 34.3
+    }
+  ]
+}

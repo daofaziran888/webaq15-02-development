@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "id": "west-magnet",
+  "register": "GEO-0001",
+  "datum": "发掘区独立基准",
+  "points": [
+    {
+      "point": "WEST-MAGNET-01",
+      "east": 801.4,
+      "north": 1196.5,
+      "elevation": 38.11
+    },
+    {
+      "point": "WEST-MAGNET-02",
+      "east": 802.65,
+      "north": 1196.5,
+      "elevation": 38.22
+    },
+    {
+      "point": "WEST-MAGNET-03",
+      "east": 803.9,
+      "north": 1196.5,
+      "elevation": 38.33
+    },
+    {
+      "point": "WEST-MAGNET-04",
+      "east": 805.15,
+      "north": 1196.5,
+      "elevation": 38.44
+    },
+    {
+      "point": "WEST-MAGNET-05",
+      "east": 806.4,
+      "north": 1196.5,
+      "elevation": 38.55
+    },
+    {
+      "point": "WEST-MAGNET-06",
+      "east": 807.65,
+      "north": 1196.5,
+      "elevation": 38.66
+    },
+    {
+      "point": "WEST-MAGNET-07",
+      "east": 808.9,
+      "north": 1196.5,
+      "elevation": 38.77
+    },
+    {
+      "point": "WEST-MAGNET-08",
+      "east": 810.15,
+      "north": 1196.5,
+      "elevation": 38.88
+    },
+    {
+      "point": "WEST-MAGNET-09",
+      "east": 811.4,
+      "north": 1196.5,
+      "elevation": 38.99
+    },
+    {
+      "point": "WEST-MAGNET-10",
+      "east": 812.65,
+      "north": 1196.5,
+      "elevation": 39.1
+    },
+    {
+      "point": "WEST-MAGNET-11",
+      "east": 813.9,
+      "north": 1196.5,
+      "elevation": 38.0
+    },
+    {
+      "point": "WEST-MAGNET-12",
+      "east": 800.15,
+      "north": 1197.3,
+      "elevation": 37.9
+    },
+    {
+      "point": "WEST-MAGNET-13",
+      "east": 801.4,
+      "north": 1197.3,
+      "elevation": 38.01
+    },
+    {
+      "point": "WEST-MAGNET-14",
+      "east": 802.65,
+      "north": 1197.3,
+      "elevation": 38.12
+    },
+    {
+      "point": "WEST-MAGNET-15",
+      "east": 803.9,
+      "north": 1197.3,
+      "elevation": 38.23
+    },
+    {
+      "point": "WEST-MAGNET-16",
+      "east": 805.15,
+      "north": 1197.3,
+      "elevation": 38.34
+    },
+    {
+      "point": "WEST-MAGNET-17",
+      "east": 806.4,
+      "north": 1197.3,
+      "elevation": 38.45
+    },
+    {
+      "point": "WEST-MAGNET-18",
+      "east": 807.65,
+      "north": 1197.3,
+      "elevation": 38.56
+    },
+    {
+      "point": "WEST-MAGNET-19",
+      "east": 808.9,
+      "north": 1197.3,
+      "elevation": 38.67
+    },
+    {
+      "point": "WEST-MAGNET-20",
+      "east": 810.15,
+      "north": 1197.3,
+      "elevation": 38.78
+    },
+    {
+      "point": "WEST-MAGNET-21",
+      "east": 811.4,
+      "north": 1197.3,
+      "elevation": 38.89
+    },
+    {
+      "point": "WEST-MAGNET-22",
+      "east": 812.65,
+      "north": 1197.3,
+      "elevation": 37.79
+    },
+    {
+      "point": "WEST-MAGNET-23",
+      "east": 813.9,
+      "north": 1197.3,
+      "elevation": 37.9
+    },
+    {
+      "point": "WEST-MAGNET-24",
+      "east": 800.15,
+      "north": 1198.1,
+      "elevation": 37.8
+    }
+  ]
+}

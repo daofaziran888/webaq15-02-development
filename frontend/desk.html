@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>性能剖析看板 - 考古探方记录台</title>
+<style>
+  :root { --bg: #0f172a; --card: #1e293b; --text: #e2e8f0; --muted: #94a3b8; --accent: #38bdf8; --warn: #fbbf24; --danger: #ef4444; --success: #22c55e; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: var(--bg); color: var(--text); font-family: system-ui, sans-serif; padding: 1.5rem; min-height: 100vh; }
+  nav { margin-bottom: 1.5rem; }
+  nav a { color: var(--accent); text-decoration: none; font-size: 0.875rem; }
+  h1 { font-size: 1.5rem; margin-bottom: 0.25rem; color: var(--accent); }
+  .subtitle { color: var(--muted); font-size: 0.875rem; margin-bottom: 1.5rem; }
+  .grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); margin-bottom: 1.5rem; }
+  .card { background: var(--card); border-radius: 0.75rem; padding: 1.25rem; border: 1px solid #334155; }
+  .card h3 { font-size: 0.825rem; color: var(--muted); margin-bottom: 0.5rem; text-transform: uppercase; letter-spacing: 0.05em; }
+  .card .value { font-size: 2rem; font-weight: 700; }
+  .card .unit { font-size: 0.875rem; color: var(--muted); margin-left: 0.25rem; }
+  .section-title { font-size: 1.1rem; margin: 1.5rem 0 0.75rem; color: var(--accent); }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border-radius: 0.75rem; overflow: hidden; }
+  th, td { padding: 0.625rem 1rem; text-align: left; font-size: 0.875rem; border-bottom: 1px solid #334155; }
+  th { color: var(--muted); font-weight: 600; background: #1a2744; }
+  .bar-wrap { width: 100%; height: 8px; background: #334155; border-radius: 4px; overflow: hidden; }
+  .bar { height: 100%; border-radius: 4px; transition: width 0.4s; }
+  .bar-fast { background: var(--success); }
+  .bar-mid { background: var(--warn); }
+  .bar-slow { background: var(--danger); }
+  .bottleneck { padding: 0.75rem; background: #422006; border-left: 3px solid var(--warn); margin-bottom: 0.5rem; border-radius: 0 0.5rem 0.5rem 0; font-size: 0.875rem; }
+  .bottleneck strong { color: var(--warn); }
+  .snapshot { padding: 0.75rem; background: #1a2a3a; border-left: 3px solid var(--accent); margin-bottom: 0.5rem; border-radius: 0 0.5rem 0.5rem 0; font-size: 0.75rem; color: var(--muted); }
+  .inline-chart { display: flex; align-items: center; gap: 0.5rem; }
+  .inline-bar { flex: 1; height: 6px; background: #334155; border-radius: 3px; overflow: hidden; display: inline-block; }
+  .inline-fill { height: 100%; background: var(--accent); border-radius: 3px; }
+  #refresh { margin-bottom: 1rem; padding: 0.5rem 1.25rem; border: 1px solid var(--accent); color: var(--accent); background: transparent; border-radius: 0.5rem; cursor: pointer; font-size: 0.875rem; }
+  #refresh:hover { background: var(--accent); color: var(--bg); }
+</style>
+</head>
+<body>
+<nav><a href="/">返回工作台</a></nav>
+<main>
+<h1>性能剖析看板</h1>
+<p class="subtitle">考古探方记录台 &middot; 实时性能检测 &middot; 历史快照</p>
+<button id="refresh">刷新看板</button>
+
+<div class="grid">
+  <div class="card"><h3>首次 TTI (ms)</h3><div class="value" id="tti">--</div></div>
+  <div class="card"><h3>CLS 累积布局偏移</h3><div class="value" id="cls">--</div></div>
+  <div class="card"><h3>存储占用 (KB)</h3><div class="value" id="storage-size">--</div></div>
+  <div class="card"><h3>模块总数</h3><div class="value" id="module-count">--</div></div>
+  <div class="card"><h3>记录总量</h3><div class="value" id="total-records">--</div></div>
+  <div class="card"><h3>瓶颈模块数</h3><div class="value" id="bottleneck-count">--</div></div>
+</div>
+
+<h2 class="section-title">模块耗时排行</h2>
+<table>
+  <thead><tr><th>模块</th><th>记录数</th><th>读取耗时 (ms)</th><th>耗时占比</th><th>状态</th></tr></thead>
+  <tbody id="timing-table"></tbody>
+</table>
+
+<h2 class="section-title">瓶颈检测</h2>
+<div id="bottlenecks"></div>
+
+<h2 class="section-title">历史快照</h2>
+<div id="snapshots"></div>
+</main>
+<script type="module" src="./desk.js"></script>
+
+</body>
+</html>

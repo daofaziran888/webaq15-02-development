@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "id": "south-depth",
+  "register": "LEVE-0003",
+  "datum": "发掘区独立基准",
+  "points": [
+    {
+      "point": "SOUTH-DEPTH-01",
+      "east": 876.4,
+      "north": 1235.5,
+      "elevation": 39.86
+    },
+    {
+      "point": "SOUTH-DEPTH-02",
+      "east": 877.65,
+      "north": 1235.5,
+      "elevation": 39.97
+    },
+    {
+      "point": "SOUTH-DEPTH-03",
+      "east": 878.9,
+      "north": 1235.5,
+      "elevation": 40.08
+    },
+    {
+      "point": "SOUTH-DEPTH-04",
+      "east": 880.15,
+      "north": 1235.5,
+      "elevation": 40.19
+    },
+    {
+      "point": "SOUTH-DEPTH-05",
+      "east": 881.4,
+      "north": 1235.5,
+      "elevation": 40.3
+    },
+    {
+      "point": "SOUTH-DEPTH-06",
+      "east": 882.65,
+      "north": 1235.5,
+      "elevation": 40.41
+    },
+    {
+      "point": "SOUTH-DEPTH-07",
+      "east": 883.9,
+      "north": 1235.5,
+      "elevation": 40.52
+    },
+    {
+      "point": "SOUTH-DEPTH-08",
+      "east": 885.15,
+      "north": 1235.5,
+      "elevation": 40.63
+    },
+    {
+      "point": "SOUTH-DEPTH-09",
+      "east": 886.4,
+      "north": 1235.5,
+      "elevation": 40.74
+    },
+    {
+      "point": "SOUTH-DEPTH-10",
+      "east": 887.65,
+      "north": 1235.5,
+      "elevation": 40.85
+    },
+    {
+      "point": "SOUTH-DEPTH-11",
+      "east": 888.9,
+      "north": 1235.5,
+      "elevation": 39.75
+    },
+    {
+      "point": "SOUTH-DEPTH-12",
+      "east": 875.15,
+      "north": 1236.3,
+      "elevation": 39.65
+    },
+    {
+      "point": "SOUTH-DEPTH-13",
+      "east": 876.4,
+      "north": 1236.3,
+      "elevation": 39.76
+    },
+    {
+      "point": "SOUTH-DEPTH-14",
+      "east": 877.65,
+      "north": 1236.3,
+      "elevation": 39.87
+    },
+    {
+      "point": "SOUTH-DEPTH-15",
+      "east": 878.9,
+      "north": 1236.3,
+      "elevation": 39.98
+    },
+    {
+      "point": "SOUTH-DEPTH-16",
+      "east": 880.15,
+      "north": 1236.3,
+      "elevation": 40.09
+    },
+    {
+      "point": "SOUTH-DEPTH-17",
+      "east": 881.4,
+      "north": 1236.3,
+      "elevation": 40.2
+    },
+    {
+      "point": "SOUTH-DEPTH-18",
+      "east": 882.65,
+      "north": 1236.3,
+      "elevation": 40.31
+    },
+    {
+      "point": "SOUTH-DEPTH-19",
+      "east": 883.9,
+      "north": 1236.3,
+      "elevation": 40.42
+    },
+    {
+      "point": "SOUTH-DEPTH-20",
+      "east": 885.15,
+      "north": 1236.3,
+      "elevation": 40.53
+    },
+    {
+      "point": "SOUTH-DEPTH-21",
+      "east": 886.4,
+      "north": 1236.3,
+      "elevation": 40.64
+    },
+    {
+      "point": "SOUTH-DEPTH-22",
+      "east": 887.65,
+      "north": 1236.3,
+      "elevation": 39.54
+    },
+    {
+      "point": "SOUTH-DEPTH-23",
+      "east": 888.9,
+      "north": 1236.3,
+      "elevation": 39.65
+    },
+    {
+      "point": "SOUTH-DEPTH-24",
+      "east": 875.15,
+      "north": 1237.1,
+      "elevation": 39.55
+    }
+  ]
+}

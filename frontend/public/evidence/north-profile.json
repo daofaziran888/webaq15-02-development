@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "id": "north-profile",
+  "register": "LAYE-0002",
+  "datum": "发掘区独立基准",
+  "points": [
+    {
+      "point": "NORTH-PROFILE-01",
+      "east": 576.4,
+      "north": 1079.5,
+      "elevation": 32.86
+    },
+    {
+      "point": "NORTH-PROFILE-02",
+      "east": 577.65,
+      "north": 1079.5,
+      "elevation": 32.97
+    },
+    {
+      "point": "NORTH-PROFILE-03",
+      "east": 578.9,
+      "north": 1079.5,
+      "elevation": 33.08
+    },
+    {
+      "point": "NORTH-PROFILE-04",
+      "east": 580.15,
+      "north": 1079.5,
+      "elevation": 33.19
+    },
+    {
+      "point": "NORTH-PROFILE-05",
+      "east": 581.4,
+      "north": 1079.5,
+      "elevation": 33.3
+    },
+    {
+      "point": "NORTH-PROFILE-06",
+      "east": 582.65,
+      "north": 1079.5,
+      "elevation": 33.41
+    },
+    {
+      "point": "NORTH-PROFILE-07",
+      "east": 583.9,
+      "north": 1079.5,
+      "elevation": 33.52
+    },
+    {
+      "point": "NORTH-PROFILE-08",
+      "east": 585.15,
+      "north": 1079.5,
+      "elevation": 33.63
+    },
+    {
+      "point": "NORTH-PROFILE-09",
+      "east": 586.4,
+      "north": 1079.5,
+      "elevation": 33.74
+    },
+    {
+      "point": "NORTH-PROFILE-10",
+      "east": 587.65,
+      "north": 1079.5,
+      "elevation": 33.85
+    },
+    {
+      "point": "NORTH-PROFILE-11",
+      "east": 588.9,
+      "north": 1079.5,
+      "elevation": 32.75
+    },
+    {
+      "point": "NORTH-PROFILE-12",
+      "east": 575.15,
+      "north": 1080.3,
+      "elevation": 32.65
+    },
+    {
+      "point": "NORTH-PROFILE-13",
+      "east": 576.4,
+      "north": 1080.3,
+      "elevation": 32.76
+    },
+    {
+      "point": "NORTH-PROFILE-14",
+      "east": 577.65,
+      "north": 1080.3,
+      "elevation": 32.87
+    },
+    {
+      "point": "NORTH-PROFILE-15",
+      "east": 578.9,
+      "north": 1080.3,
+      "elevation": 32.98
+    },
+    {
+      "point": "NORTH-PROFILE-16",
+      "east": 580.15,
+      "north": 1080.3,
+      "elevation": 33.09
+    },
+    {
+      "point": "NORTH-PROFILE-17",
+      "east": 581.4,
+      "north": 1080.3,
+      "elevation": 33.2
+    },
+    {
+      "point": "NORTH-PROFILE-18",
+      "east": 582.65,
+      "north": 1080.3,
+      "elevation": 33.31
+    },
+    {
+      "point": "NORTH-PROFILE-19",
+      "east": 583.9,
+      "north": 1080.3,
+      "elevation": 33.42
+    },
+    {
+      "point": "NORTH-PROFILE-20",
+      "east": 585.15,
+      "north": 1080.3,
+      "elevation": 33.53
+    },
+    {
+      "point": "NORTH-PROFILE-21",
+      "east": 586.4,
+      "north": 1080.3,
+      "elevation": 33.64
+    },
+    {
+      "point": "NORTH-PROFILE-22",
+      "east": 587.65,
+      "north": 1080.3,
+      "elevation": 32.54
+    },
+    {
+      "point": "NORTH-PROFILE-23",
+      "east": 588.9,
+      "north": 1080.3,
+      "elevation": 32.65
+    },
+    {
+      "point": "NORTH-PROFILE-24",
+      "east": 575.15,
+      "north": 1081.1,
+      "elevation": 32.55
+    }
+  ]
+}

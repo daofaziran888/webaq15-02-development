@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "id": "north-trench",
+  "register": "TREN-0001",
+  "datum": "发掘区独立基准",
+  "points": [
+    {
+      "point": "NORTH-TRENCH-01",
+      "east": 501.4,
+      "north": 1040.5,
+      "elevation": 31.11
+    },
+    {
+      "point": "NORTH-TRENCH-02",
+      "east": 502.65,
+      "north": 1040.5,
+      "elevation": 31.22
+    },
+    {
+      "point": "NORTH-TRENCH-03",
+      "east": 503.9,
+      "north": 1040.5,
+      "elevation": 31.33
+    },
+    {
+      "point": "NORTH-TRENCH-04",
+      "east": 505.15,
+      "north": 1040.5,
+      "elevation": 31.44
+    },
+    {
+      "point": "NORTH-TRENCH-05",
+      "east": 506.4,
+      "north": 1040.5,
+      "elevation": 31.55
+    },
+    {
+      "point": "NORTH-TRENCH-06",
+      "east": 507.65,
+      "north": 1040.5,
+      "elevation": 31.66
+    },
+    {
+      "point": "NORTH-TRENCH-07",
+      "east": 508.9,
+      "north": 1040.5,
+      "elevation": 31.77
+    },
+    {
+      "point": "NORTH-TRENCH-08",
+      "east": 510.15,
+      "north": 1040.5,
+      "elevation": 31.88
+    },
+    {
+      "point": "NORTH-TRENCH-09",
+      "east": 511.4,
+      "north": 1040.5,
+      "elevation": 31.99
+    },
+    {
+      "point": "NORTH-TRENCH-10",
+      "east": 512.65,
+      "north": 1040.5,
+      "elevation": 32.1
+    },
+    {
+      "point": "NORTH-TRENCH-11",
+      "east": 513.9,
+      "north": 1040.5,
+      "elevation": 31.0
+    },
+    {
+      "point": "NORTH-TRENCH-12",
+      "east": 500.15,
+      "north": 1041.3,
+      "elevation": 30.9
+    },
+    {
+      "point": "NORTH-TRENCH-13",
+      "east": 501.4,
+      "north": 1041.3,
+      "elevation": 31.01
+    },
+    {
+      "point": "NORTH-TRENCH-14",
+      "east": 502.65,
+      "north": 1041.3,
+      "elevation": 31.12
+    },
+    {
+      "point": "NORTH-TRENCH-15",
+      "east": 503.9,
+      "north": 1041.3,
+      "elevation": 31.23
+    },
+    {
+      "point": "NORTH-TRENCH-16",
+      "east": 505.15,
+      "north": 1041.3,
+      "elevation": 31.34
+    },
+    {
+      "point": "NORTH-TRENCH-17",
+      "east": 506.4,
+      "north": 1041.3,
+      "elevation": 31.45
+    },
+    {
+      "point": "NORTH-TRENCH-18",
+      "east": 507.65,
+      "north": 1041.3,
+      "elevation": 31.56
+    },
+    {
+      "point": "NORTH-TRENCH-19",
+      "east": 508.9,
+      "north": 1041.3,
+      "elevation": 31.67
+    },
+    {
+      "point": "NORTH-TRENCH-20",
+      "east": 510.15,
+      "north": 1041.3,
+      "elevation": 31.78
+    },
+    {
+      "point": "NORTH-TRENCH-21",
+      "east": 511.4,
+      "north": 1041.3,
+      "elevation": 31.89
+    },
+    {
+      "point": "NORTH-TRENCH-22",
+      "east": 512.65,
+      "north": 1041.3,
+      "elevation": 30.79
+    },
+    {
+      "point": "NORTH-TRENCH-23",
+      "east": 513.9,
+      "north": 1041.3,
+      "elevation": 30.9
+    },
+    {
+      "point": "NORTH-TRENCH-24",
+      "east": 500.15,
+      "north": 1042.1,
+      "elevation": 30.8
+    }
+  ]
+}
